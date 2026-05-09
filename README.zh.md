@@ -1,5 +1,7 @@
 # run-raw-model-using-raw-method
 
+![](/image1.png)
+
 從零開始、純 CPU 實作的
 [DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B)
 （Qwen2 架構）transformer 推論程式，全部用標準 C 寫成,
